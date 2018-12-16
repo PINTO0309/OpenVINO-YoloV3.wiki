@@ -1,4 +1,4 @@
-# tf.exp
+# tf.exp (Not supported by OpenVINO)
 **Computes exponential of x element-wise.  
 y = e ^ x  
 e ≒ 2.7**

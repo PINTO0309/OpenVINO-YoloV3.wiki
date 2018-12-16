@@ -3,7 +3,7 @@
 y = e^x  
 e ≒ 2.7**
 ```python
-tf.math.exp(
+tf.exp(
     x,
     name=None
 )

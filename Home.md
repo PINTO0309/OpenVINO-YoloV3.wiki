@@ -1,6 +1,6 @@
 # tf.exp
 **Computes exponential of x element-wise.  
-y = e^x  
+y = e ^ x  
 e ≒ 2.7**
 ```python
 tf.exp(
@@ -13,4 +13,12 @@ tf.exp(
 ```python
 tf.fill([2, 3], 2.7) ==> [[2.7, 2.7, 2.7],
                           [2.7, 2.7, 2.7]]
+```
+# tf.pow
+**Computes the power of one value to another.  
+Given a tensor x and a tensor y, this operation computes `x ^ y` for corresponding elements in x and y.**  
+```python
+x = tf.constant([[2, 2], [3, 3]])
+y = tf.constant([[8, 16], [2, 3]])
+tf.pow(x, y)  # [[256, 65536], [9, 27]]
 ```

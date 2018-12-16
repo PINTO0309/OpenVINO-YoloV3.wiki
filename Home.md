@@ -1,6 +1,7 @@
 # tf.exp
 **Computes exponential of x element-wise.  
-y = e^x**
+y = e^x  
+e ≒ 2.7**
 ```python
 tf.math.exp(
     x,

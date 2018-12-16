@@ -143,7 +143,7 @@ tf.concat([t1, t2], -1)
  [[ 4,  4,  2, 10],
   [ 5,  3, 15, 11]]]
 ```
-# tf.squeeze
+# tf.squeeze (Not supported by OpenVINO)
 ```python
 tf.squeeze(
     input: Tensor,

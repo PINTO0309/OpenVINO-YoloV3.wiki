@@ -14,6 +14,42 @@ tf.exp(
 tf.fill([2, 3], 2.7) ==> [[2.7, 2.7, 2.7],
                           [2.7, 2.7, 2.7]]
 ```
+# tf.tile
+```python
+import tensorflow as tf
+
+x = tf.constant([[1,0],[0,1]])
+with tf.Session() as sess:   
+    print(x.eval())
+
+[[1 0]
+ [0 1]]
+
+y = tf.tile(x, [2,1])
+with tf.Session() as sess:   
+    print(y.eval())
+
+[[1 0]
+ [0 1]
+ [1 0]
+ [0 1]]
+
+y = tf.tile(x, [1,2])
+with tf.Session() as sess:   
+    print(y.eval())
+
+[[1 0 1 0]
+ [0 1 0 1]]
+
+y = tf.tile(x, [2,2])
+with tf.Session() as sess:   
+    print(y.eval())
+
+[[1 0 1 0]
+ [0 1 0 1]
+ [1 0 1 0]
+ [0 1 0 1]]
+```
 # tf.pow
 **Computes the power of one value to another.  
 Given a tensor x and a tensor y, this operation computes `x ^ y` for corresponding elements in x and y.**  

@@ -1,5 +1,29 @@
 **https://github.com/khanh1412/tiny-yolo-tensorflow.git**
 
+**Preprocessing**
+```bash
+sudo -H pip3 install sh
+./scripts/get_coco.sh
+
+create_graph.py
+
+        height = 416
+        width = 416
+        anchor1 = ((344,319), (135,169), (81,82))
+        anchor2 = ((37,58), (23,27), (10,14))
+        classes = 80
+        batch_size = 1
+        image_depth = 3
+
+datahandler.py
+
+images_path = os.path.join(data_path, "images/train2014")
+labels_path = os.path.join(data_path, "labels")
+
+make create
+make train
+```
+
 **Result of summarize_graph**
 ```bash
 xxxx@ubuntu:~/git/tensorflow$ bazel-bin/tensorflow/tools/graph_transforms/summarize_graph \

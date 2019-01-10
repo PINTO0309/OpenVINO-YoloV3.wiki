@@ -1,5 +1,6 @@
 **https://github.com/khanh1412/tiny-yolo-tensorflow.git**
 
+**Result of summarize_graph**
 ```bash
 xxxx@ubuntu:~/git/tensorflow$ bazel-bin/tensorflow/tools/graph_transforms/summarize_graph \
 --in_graph=/home/b920405/git/tiny-yolo-tensorflow/train_graph/tiny-yolo-final.pb

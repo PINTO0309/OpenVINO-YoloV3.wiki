@@ -60,3 +60,22 @@ bazel run tensorflow/tools/benchmark:benchmark_model -- \
 --input_layer_shape=1,416,416,3 \
 --output_layer=YOLO/output1,YOLO/output2
 ```
+
+**coversion error.**
+```bash
+[ ERROR ]  List of operations that cannot be converted to IE IR:
+[ ERROR ]      Exp (6)
+[ ERROR ]          YOLO/Exp
+[ ERROR ]          YOLO/Exp_1
+[ ERROR ]          YOLO/Exp_2
+[ ERROR ]          YOLO/Exp_3
+[ ERROR ]          YOLO/Exp_4
+[ ERROR ]          YOLO/Exp_5
+[ ERROR ]      Floor (2)
+[ ERROR ]          YOLO/conv_14/drop/Floor
+[ ERROR ]          YOLO/conv_18/drop/Floor
+[ ERROR ]      RandomUniform (2)
+[ ERROR ]          YOLO/conv_14/drop/random_uniform/RandomUniform
+[ ERROR ]          YOLO/conv_18/drop/random_uniform/RandomUniform
+[ ERROR ]  Part of the nodes was not translated to IE. Stopped. 
+```

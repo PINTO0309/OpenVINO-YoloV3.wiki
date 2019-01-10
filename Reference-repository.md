@@ -24,6 +24,11 @@ make create
 make train
 ```
 
+**Execute slimpb.py**
+```bash
+$ python3 slimpb.py
+```
+
 **Execute freeze_graph**
 ```bash
 $ python3 freeze_graph.py \

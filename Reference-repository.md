@@ -24,6 +24,16 @@ make create
 make train
 ```
 
+**Execute freeze_graph**
+```bash
+$ python3 freeze_graph.py \
+--input_graph=train_graph/tiny-yolo-final.ckpt.pbtxt \
+--input_checkpoint=train_graph/tiny-yolo-final.ckpt \
+--output_graph=train_graph/tiny-yolo-final.pb \
+--output_node_names=YOLO/output1,YOLO/output2 \
+--input_binary=False
+```
+
 **Result of summarize_graph**
 ```bash
 xxxx@ubuntu:~/git/tensorflow$ bazel-bin/tensorflow/tools/graph_transforms/summarize_graph \

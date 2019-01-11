@@ -58,7 +58,7 @@ tf.tile(t, [2])
 tf.shape(tf.tile(t2, [3, 1, 1]))  
 # [6, 3, 5]
 ```
-# tf.pow
+# tf.pow (Not supported by OpenVINO)
 **Computes the power of one value to another.  
 Given a tensor x and a tensor y, this operation computes `x ^ y` for corresponding elements in x and y.**  
 ```python

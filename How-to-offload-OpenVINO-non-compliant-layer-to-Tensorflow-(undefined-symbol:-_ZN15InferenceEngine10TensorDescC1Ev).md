@@ -14,7 +14,9 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 
 ## Results
 ### By Tensorflow version
-#### tensorflow v1.4.1 + bazel 0.11.1 ---  
+#### tensorflow r1.4 + bazel 0.11.1 ---  
+
+#### tensorflow v1.4.1 + bazel 0.11.1 --- ".so" Something is wrong  
 ```bash
 $ mkdir bazel;cd bazel
 $ wget https://github.com/bazelbuild/bazel/releases/download/0.11.1/bazel-0.11.1-dist.zip

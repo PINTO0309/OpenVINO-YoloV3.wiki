@@ -45,6 +45,13 @@ bazel build --incompatible_load_argument_is_label=false //tensorflow/cc/inferenc
 ```
 
 #### tensorflow v1.5.1 + bazel 0.17.2  --- ".so" Something is wrong  
+```bash
+$ mkdir bazel;cd bazel
+$ wget https://github.com/bazelbuild/bazel/releases/download/0.17.2/bazel-0.17.2-dist.zip
+$ unzip bazel-0.17.2-dist.zip;rm bazel-0.17.2-dist.zip
+$ sudo bash ./compile.sh
+$ sudo cp output/bazel /usr/local/bin
+```
 ![09](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/09.png)
 ```bash
 $ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
@@ -55,6 +62,13 @@ bazel build //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
 See (https://github.com/tensorflow/tensorflow/issues/18450)  
 ![08](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/08.png)  
 #### tensorflow v1.6.0 + bazel 0.17.2  --- See (https://github.com/tensorflow/tensorflow/issues/18450), ".so" Something is wrong  
+```bash
+$ mkdir bazel;cd bazel
+$ wget https://github.com/bazelbuild/bazel/releases/download/0.17.2/bazel-0.17.2-dist.zip
+$ unzip bazel-0.17.2-dist.zip;rm bazel-0.17.2-dist.zip
+$ sudo bash ./compile.sh
+$ sudo cp output/bazel /usr/local/bin
+```
 ![08](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/08.png)  
 #### tensorflow v1.7.1 + bazel 0.17.2  --- ".so" Something is wrong  
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  

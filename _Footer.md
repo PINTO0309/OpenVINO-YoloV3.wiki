@@ -98,5 +98,10 @@ source /opt/intel/computer_vision_sdk/bin/setupvars.sh #<--- Add
 
 $ source ~/.bashrc
 
+$ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
+
+#bazel build --config=monolithic //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
+bazel build //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
+
 $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```

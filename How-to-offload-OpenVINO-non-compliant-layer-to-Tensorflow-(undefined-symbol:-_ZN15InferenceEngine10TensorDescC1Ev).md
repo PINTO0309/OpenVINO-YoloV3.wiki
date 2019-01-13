@@ -30,7 +30,7 @@ $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
 #          native.bazel_version, bazel_version))
 ```
 ```bash
-$ sudo /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/external/io_bazel_rules_closure/closure/repositories.bzl
+$ sudo nano /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/external/io_bazel_rules_closure/closure/repositories.bzl
 
 #    if minimum_bazel_version > current_bazel_version:
 #      fail("%s requires Bazel >=%s but was %s" % (
@@ -43,7 +43,11 @@ $ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_c
 #bazel build --config=monolithic //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
 bazel build --incompatible_load_argument_is_label=false //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
 ```
+```bash
+$ cd $TF_ROOT_DIR
+$ ./configure
 
+```
 #### tensorflow v1.5.1 + bazel 0.17.2  --- ".so" Something is wrong  
 ```bash
 $ mkdir bazel;cd bazel

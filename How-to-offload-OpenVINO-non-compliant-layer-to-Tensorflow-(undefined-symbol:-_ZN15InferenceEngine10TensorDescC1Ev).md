@@ -15,6 +15,20 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 ## Results
 ### By Tensorflow version
 #### tensorflow v1.4.1  ---  
+```bash
+$ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
+
+#    if minimum_bazel_version > current_bazel_version:
+#      fail("\nCurrent Bazel version is {}, expected at least {}\n".format(
+#          native.bazel_version, bazel_version))
+```
+```bash
+$ sudo /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/external/io_bazel_rules_closure/closure/repositories.bzl
+
+#    if minimum_bazel_version > current_bazel_version:
+#      fail("%s requires Bazel >=%s but was %s" % (
+#          project, bazel_version, native.bazel_version))
+```
 #### tensorflow v1.5.1  --- ".so" Something is wrong  
 ![09](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/09.png)
 ```bash

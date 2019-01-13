@@ -83,7 +83,6 @@ build --define=grpc_no_ares=true #<--- Add to final line
 $ bazel build \
 --incompatible_remove_native_http_archive=false \
 --incompatible_package_name_is_a_function=false \
---verbose_failures \
 --config=opt \
 //tensorflow/tools/pip_package:build_pip_package
 

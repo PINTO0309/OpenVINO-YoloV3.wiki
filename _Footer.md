@@ -76,5 +76,6 @@ Preconfigured Bazel build configs. You can use any of the below by adding "--con
 Configuration finished
 
 $ sudo /var/lib/dpkg/info/ca-certificates-java.postinst configure
+$ sudo rm -rf /home/<username>/.cache/bazel/_bazel_<username>
 $ bazel build --incompatible_remove_native_http_archive=false --incompatible_package_name_is_a_function=false --config=opt //tensorflow/tools/pip_package:build_pip_package
 ```

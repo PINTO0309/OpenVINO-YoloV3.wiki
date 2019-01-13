@@ -14,7 +14,7 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 
 ## Results
 ### By Tensorflow version
-#### tensorflow v1.4.1  ---  
+#### tensorflow v1.4.1 + bazel 0.11.1 --- See (https://github.com/tensorflow/tensorflow/issues/15492)  
 ```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
 

@@ -65,5 +65,5 @@ Preconfigured Bazel build configs. You can use any of the below by adding "--con
 	--config=ngraph      	# Build with Intel nGraph support.
 Configuration finished
 
-$ bazel build --config=opt --config=mkl //tensorflow/tools/pip_package:build_pip_package
+$ bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 ```

@@ -19,7 +19,7 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 $ mkdir bazel;cd bazel
 $ wget https://github.com/bazelbuild/bazel/releases/download/0.11.1/bazel-0.11.1-dist.zip
 $ unzip bazel-0.11.1-dist.zip;rm bazel-0.11.1-dist.zip
-$ 
+$ sudo bash ./compile.sh
 ```
 ```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl

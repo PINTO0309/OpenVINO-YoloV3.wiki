@@ -1,12 +1,26 @@
+## Overview
 - **[How to offload OpenVINO non-compliant layer to Tensorflow (undefined symbol: _ZN15InferenceEngine10TensorDescC1Ev)](https://software.intel.com/en-us/forums/computer-vision/topic/802345)**
 
+## Procedure
+```bash
+$ export TF_ROOT_DIR=/home/xxxx/tensorflow
+$ sudo rm -rf tensorflow
+$ sudo rm -rf /home/xxxx/.cache/bazel/_bazel_root
+$ git clone -b v1.x.x https://github.com/tensorflow/tensorflow.git
+$ cd tensorflow
+$ git checkout -b v1.x.x
+$ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
+```
+
+## Results
+### By Tensorflow version
 tensorflow v1.6.0  --- See (https://github.com/tensorflow/tensorflow/issues/18450), ".so" Something is wrong  
 ![08](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/08.png)  
 tensorflow v1.7.1  --- ".so" Something is wrong  
 tensorflow v1.9.0  --- ".so" Something is wrong  
 tensorflow v1.11.0 --- ".so" Something is wrong  
 tensorflow v1.12.0 --- ".so" Something is wrong  
-
+### Symbolic link status
 ```bash
 xxxx@ubuntu:~/git/tiny-yolo-tensorflow$ ldd -r libtensorflow_call_layer.so
 	linux-vdso.so.1 =>  (0x00007fff2c9b5000)
@@ -21,14 +35,4 @@ undefined symbol: _ZN15InferenceEngine10TensorDescC1Ev	(./libtensorflow_call_lay
 undefined symbol: _ZNK15InferenceEngine4Data13getTensorDescEv	(./libtensorflow_call_layer.so)
 undefined symbol: _ZN15InferenceEngine12BlockingDescC1ERKSt6vectorImSaImEES5_	(./libtensorflow_call_layer.so)
 undefined symbol: _ZN15InferenceEngine10TensorDescC1ERKNS_9PrecisionESt6vectorImSaImEERKNS_12BlockingDescE	(./libtensorflow_call_layer.so)
-```
-
-```bash
-$ export TF_ROOT_DIR=/home/xxxx/tensorflow
-$ sudo rm -rf tensorflow
-$ sudo rm -rf /home/xxxx/.cache/bazel/_bazel_root
-$ git clone -b v1.x.x https://github.com/tensorflow/tensorflow.git
-$ cd tensorflow
-$ git checkout -b v1.x.x
-$ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```

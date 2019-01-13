@@ -29,6 +29,13 @@ $ sudo /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/exte
 #      fail("%s requires Bazel >=%s but was %s" % (
 #          project, bazel_version, native.bazel_version))
 ```
+```bash
+$ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
+
+#bazel build --config=monolithic //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
+bazel build --incompatible_load_argument_is_label=false //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
+```
+
 #### tensorflow v1.5.1  --- ".so" Something is wrong  
 ![09](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/09.png)
 ```bash

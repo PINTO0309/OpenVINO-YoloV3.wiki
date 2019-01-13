@@ -5,3 +5,19 @@ tensorflow v1.7.1  ---
 tensorflow v1.9.0  --- ".so" Something is wrong  
 tensorflow v1.11.0 --- ".so" Something is wrong  
 tensorflow v1.12.0 --- ".so" Something is wrong  
+
+```bash
+xxxx@ubuntu:~/git/tiny-yolo-tensorflow$ ldd -r libtensorflow_call_layer.so
+	linux-vdso.so.1 =>  (0x00007fff2c9b5000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007ff5b4f7a000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007ff5b4d5d000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007ff5b4a54000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007ff5b46d2000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007ff5b44bc000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007ff5b40f2000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007ff5ba83c000)
+undefined symbol: _ZN15InferenceEngine10TensorDescC1Ev	(./libtensorflow_call_layer.so)
+undefined symbol: _ZNK15InferenceEngine4Data13getTensorDescEv	(./libtensorflow_call_layer.so)
+undefined symbol: _ZN15InferenceEngine12BlockingDescC1ERKSt6vectorImSaImEES5_	(./libtensorflow_call_layer.so)
+undefined symbol: _ZN15InferenceEngine10TensorDescC1ERKNS_9PrecisionESt6vectorImSaImEERKNS_12BlockingDescE	(./libtensorflow_call_layer.so)
+```

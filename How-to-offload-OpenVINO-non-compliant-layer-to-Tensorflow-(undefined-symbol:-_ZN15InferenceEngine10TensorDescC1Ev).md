@@ -20,6 +20,7 @@ $ mkdir bazel;cd bazel
 $ wget https://github.com/bazelbuild/bazel/releases/download/0.11.1/bazel-0.11.1-dist.zip
 $ unzip bazel-0.11.1-dist.zip;rm bazel-0.11.1-dist.zip
 $ sudo bash ./compile.sh
+$ sudo cp output/bazel /usr/local/bin
 ```
 ```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl

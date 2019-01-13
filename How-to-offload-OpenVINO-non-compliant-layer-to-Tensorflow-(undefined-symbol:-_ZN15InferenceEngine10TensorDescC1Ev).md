@@ -24,6 +24,7 @@ undefined symbol: _ZN15InferenceEngine10TensorDescC1ERKNS_9PrecisionESt6vectorIm
 ```
 
 ```bash
+$ export TF_ROOT_DIR=/home/xxxx/tensorflow
 $ sudo rm -rf tensorflow
 $ sudo rm -rf /home/xxxx/.cache/bazel/_bazel_root
 $ git clone -b v1.x.x https://github.com/tensorflow/tensorflow.git

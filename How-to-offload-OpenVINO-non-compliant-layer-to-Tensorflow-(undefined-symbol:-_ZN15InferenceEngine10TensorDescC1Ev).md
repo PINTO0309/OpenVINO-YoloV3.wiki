@@ -16,6 +16,12 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 ### By Tensorflow version
 #### tensorflow v1.4.1 + bazel 0.11.1 ---  
 ```bash
+$ mkdir bazel;cd bazel
+$ wget https://github.com/bazelbuild/bazel/releases/download/0.11.1/bazel-0.11.1-dist.zip
+$ unzip bazel-0.11.1-dist.zip;rm bazel-0.11.1-dist.zip
+$ 
+```
+```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
 
 #    if minimum_bazel_version > current_bazel_version:

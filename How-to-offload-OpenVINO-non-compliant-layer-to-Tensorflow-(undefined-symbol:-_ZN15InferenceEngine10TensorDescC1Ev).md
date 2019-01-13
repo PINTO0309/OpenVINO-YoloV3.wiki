@@ -50,6 +50,7 @@ Found possible Python library paths:
   /usr/lib/python3/dist-packages
   /usr/local/lib/python3.5/dist-packages
 Please input the desired Python library path to use.  Default is [/home/xxxx/git/tensorflow/models/research/object_detection] /usr/local/lib/python3.5/dist-packages
+
 Do you wish to build TensorFlow with jemalloc as malloc support? [Y/n]: y
 jemalloc as malloc support will be enabled for TensorFlow.
 
@@ -102,6 +103,7 @@ $ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_c
 bazel build --incompatible_load_argument_is_label=false //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
 ```
 ```bash
+### Although an error always occurs, ignore it and proceed to the next step.
 $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```
 ```bash

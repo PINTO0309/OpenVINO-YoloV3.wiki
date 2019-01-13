@@ -92,4 +92,9 @@ $ ./bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
 $ sudo pip3 uninstall tensorflow-gpu tensorflow
 $ sudo -H pip3 install /tmp/tensorflow_pkg/tensorflow-version-tags.whl
+$ export TF_ROOT_DIR=/home/<username>/work/tensorflow
+$ nano ~/.bashrc
+source /opt/intel/computer_vision_sdk/bin/setupvars.sh #<--- Add
+
+$ source ~/.bashrc
 ```

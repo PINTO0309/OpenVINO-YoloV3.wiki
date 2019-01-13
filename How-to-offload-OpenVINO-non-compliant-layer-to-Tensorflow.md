@@ -163,3 +163,6 @@ undefined symbol: _ZNK15InferenceEngine4Data13getTensorDescEv	(./libtensorflow_c
 undefined symbol: _ZN15InferenceEngine12BlockingDescC1ERKSt6vectorImSaImEES5_	(./libtensorflow_call_layer.so)
 undefined symbol: _ZN15InferenceEngine10TensorDescC1ERKNS_9PrecisionESt6vectorImSaImEERKNS_12BlockingDescE	(./libtensorflow_call_layer.so)
 ```
+
+## Reference
+**https://docs.openvinotoolkit.org/R5/_docs_MO_DG_prepare_model_customize_model_optimizer_Customize_Model_Optimizer.html**

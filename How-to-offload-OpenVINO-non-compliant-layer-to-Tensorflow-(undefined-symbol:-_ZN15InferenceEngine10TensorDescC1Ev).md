@@ -23,11 +23,12 @@ $ sudo bash ./compile.sh
 $ sudo cp output/bazel /usr/local/bin
 ```
 ```bash
+$ cd ~;mkdir work;cd work
 $ sudo rm -rf tensorflow
 $ sudo rm -rf /home/xxxx/.cache/bazel/_bazel_root
 
 $ git clone -b v1.4.1 https://github.com/tensorflow/tensorflow.git
-$ export TF_ROOT_DIR=/home/xxxx/tensorflow
+$ export TF_ROOT_DIR=/home/xxxx/work/tensorflow
 $ cd $TF_ROOT_DIR
 $ git checkout -b v1.4.1
 $ ./configure

@@ -34,6 +34,60 @@ $ git checkout -b v1.4.1
 $ ./configure
 ```
 ```bash
+You have bazel 0.11.1- (@non-git) installed.
+Please specify the location of python. [Default is /usr/bin/python]: /usr/bin/python3
+
+Found possible Python library paths:
+  /home/xxxx/git/tensorflow/models/research/object_detection
+  /opt/intel//computer_vision_sdk_2018.5.445/python/python3.5
+  /usr/local/lib
+  /home/xxxx/git/caffe-jacinto/python
+  .
+  /opt/movidius/caffe/python
+  /home/xxxx/git/tensorflow/models/research
+  /opt/intel//computer_vision_sdk_2018.5.445/deployment_tools/model_optimizer
+  /opt/intel//computer_vision_sdk_2018.5.445/python/python3.5/ubuntu16
+  /usr/lib/python3/dist-packages
+  /usr/local/lib/python3.5/dist-packages
+Please input the desired Python library path to use.  Default is [/home/xxxx/git/tensorflow/models/research/object_detection] /usr/local/lib/python3.5/dist-packages
+Do you wish to build TensorFlow with jemalloc as malloc support? [Y/n]: y
+jemalloc as malloc support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with Google Cloud Platform support? [Y/n]: n
+No Google Cloud Platform support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with Hadoop File System support? [Y/n]: n
+No Hadoop File System support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with Amazon S3 File System support? [Y/n]: n
+No Amazon S3 File System support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with XLA JIT support? [y/N]: n
+No XLA JIT support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with GDR support? [y/N]: n
+No GDR support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with VERBS support? [y/N]: n
+No VERBS support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with OpenCL support? [y/N]: n
+No OpenCL support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with CUDA support? [y/N]: n
+No CUDA support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with MPI support? [y/N]: n
+No MPI support will be enabled for TensorFlow.
+
+Please specify optimization flags to use during compilation when bazel option "--config=opt" is specified [Default is -march=native]: 
+
+Add "--config=mkl" to your bazel command to build with MKL support.
+Please note that MKL on MacOS or windows is still not supported.
+If you would like to use a local MKL instead of downloading, please set the environment variable "TF_MKL_ROOT" every time before build.
+Configuration finished
+```
+```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
 
 #    if minimum_bazel_version > current_bazel_version:

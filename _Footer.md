@@ -11,6 +11,10 @@ $ sudo apt-get install pkg-config zip g++ zlib1g-dev unzip python
 $ wget https://github.com/bazelbuild/bazel/releases/download/0.21.0/bazel-0.21.0-installer-linux-x86_64.sh
 $ sudo chmod +x bazel-0.21.0-installer-linux-x86_64.sh
 $ ./bazel-0.21.0-installer-linux-x86_64.sh --user
+$ nano ~/.bashrc
+export PATH="$PATH:$HOME/bin"
+
+$ source ~/.bashrc
 
 $ cd ~
 $ mkdir work;cd work

@@ -1,4 +1,4 @@
-## 【2019.01.13 Under construction】 Offload Retry bazel 0.21.0
+## 【2019.01.13 Under construction】 Offload Retry bazel 0.21.0-0.17.2
 
 ```bash
 $ sudo apt-get install python3-dev python3-pip libc-ares-dev

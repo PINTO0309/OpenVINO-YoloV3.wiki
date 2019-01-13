@@ -97,4 +97,6 @@ $ nano ~/.bashrc
 source /opt/intel/computer_vision_sdk/bin/setupvars.sh #<--- Add
 
 $ source ~/.bashrc
+
+$ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```

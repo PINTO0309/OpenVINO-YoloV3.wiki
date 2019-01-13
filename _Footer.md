@@ -75,5 +75,5 @@ Preconfigured Bazel build configs. You can use any of the below by adding "--con
 	--config=ngraph      	# Build with Intel nGraph support.
 Configuration finished
 
-$ bazel build --incompatible_remove_native_http_archive=false --config=opt //tensorflow/tools/pip_package:build_pip_package
+$ bazel build --incompatible_remove_native_http_archive=false --incompatible_package_name_is_a_function=false --config=opt //tensorflow/tools/pip_package:build_pip_package
 ```

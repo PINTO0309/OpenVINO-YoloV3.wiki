@@ -1,21 +1,22 @@
-## 【2019.01.13 Under construction】 Offload Retry bazel 0.21.0-0.17.2
+## 【2019.01.13 Under construction】 Offload Retry bazel 0.17.2 ~~0.21.0~~
 
 ```bash
 $ sudo apt-get install python3-dev python3-pip libc-ares-dev
 $ sudo -H pip3 install -U --user pip six numpy wheel mock
 $ sudo -H pip3 install -U --user keras_applications==1.0.6 --no-deps
 $ sudo -H pip3 install -U --user keras_preprocessing==1.0.5 --no-deps
+```
 
-$ cd ~
-$ sudo apt-get install pkg-config zip g++ zlib1g-dev unzip python
-$ wget https://github.com/bazelbuild/bazel/releases/download/0.21.0/bazel-0.21.0-installer-linux-x86_64.sh
-$ sudo chmod +x bazel-0.21.0-installer-linux-x86_64.sh
-$ ./bazel-0.21.0-installer-linux-x86_64.sh --user
-$ nano ~/.bashrc
-export PATH="$PATH:$HOME/bin"
+##$ cd ~  
+##$ sudo apt-get install pkg-config zip g++ zlib1g-dev unzip python  
+##$ wget https://github.com/bazelbuild/bazel/releases/download/0.21.0/bazel-0.21.0-installer-linux-x86_64.sh  
+##$ sudo chmod +x bazel-0.21.0-installer-linux-x86_64.sh  
+##$ ./bazel-0.21.0-installer-linux-x86_64.sh --user  
+##$ nano ~/.bashrc  
+##export PATH="$PATH:$HOME/bin"  
+##$ source ~/.bashrc  
 
-$ source ~/.bashrc
-
+```
 $ cd ~
 $ mkdir work;cd work
 $ git clone -b v1.12.0 https://github.com/tensorflow/tensorflow.git

@@ -83,4 +83,7 @@ $ bazel build \
 --verbose_failures \
 --config=opt \
 //tensorflow/tools/pip_package:build_pip_package
+
+$ ./bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
+$ sudo -H pip3 install /tmp/tensorflow_pkg/tensorflow-version-tags.whl
 ```

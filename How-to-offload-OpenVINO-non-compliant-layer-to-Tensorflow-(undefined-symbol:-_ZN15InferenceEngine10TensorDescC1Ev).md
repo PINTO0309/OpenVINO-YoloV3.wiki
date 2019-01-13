@@ -53,7 +53,8 @@ See (https://github.com/tensorflow/tensorflow/issues/18450)
 #### tensorflow v1.9.0  --- ".so" Something is wrong  
 #### tensorflow v1.11.0 --- ".so" Something is wrong  
 #### tensorflow v1.12.0 --- ".so" Something is wrong  
-### Symbolic link status
+  
+### Symbolic link status (".so" Something is wrong)
 ```bash
 xxxx@ubuntu:~/git/tiny-yolo-tensorflow$ ldd -r libtensorflow_call_layer.so
 	linux-vdso.so.1 =>  (0x00007fff2c9b5000)

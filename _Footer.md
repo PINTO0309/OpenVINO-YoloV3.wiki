@@ -77,6 +77,9 @@ Configuration finished
 
 $ sudo /var/lib/dpkg/info/ca-certificates-java.postinst configure
 $ sudo rm -rf /home/<username>/.cache/bazel/_bazel_<username>
+$ nano tools/bazel.rc
+build --define=grpc_no_ares=true #<--- Add to final line
+
 $ bazel build \
 --incompatible_remove_native_http_archive=false \
 --incompatible_package_name_is_a_function=false \

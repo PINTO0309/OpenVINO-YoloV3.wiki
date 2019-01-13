@@ -12,4 +12,56 @@ $ git clone -b v1.12.0 https://github.com/tensorflow/tensorflow.git
 $ cd tensorflow
 $ git checkout -b v1.12.0
 $ ./configure
+
+Please specify the location of python. [Default is /usr/bin/python]: /usr/bin/python3
+
+
+Found possible Python library paths:
+  /home/xxxx/git/tensorflow/models/research/object_detection
+  /opt/intel//computer_vision_sdk_2018.5.445/python/python3.5
+  /usr/local/lib
+  /home/xxxx/git/caffe-jacinto/python
+  .
+  /opt/movidius/caffe/python
+  /home/xxxx/git/tensorflow/models/research
+  /opt/intel//computer_vision_sdk_2018.5.445/deployment_tools/model_optimizer
+  /opt/intel//computer_vision_sdk_2018.5.445/python/python3.5/ubuntu16
+  /usr/lib/python3/dist-packages
+  /usr/local/lib/python3.5/dist-packages
+Please input the desired Python library path to use.
+Default is [/home/xxxx/git/tensorflow/models/research/object_detection] /usr/local/lib/python3.5/dist-packages
+Do you wish to build TensorFlow with Apache Ignite support? [Y/n]: 
+Apache Ignite support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with XLA JIT support? [Y/n]: 
+XLA JIT support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with OpenCL SYCL support? [y/N]: 
+No OpenCL SYCL support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with ROCm support? [y/N]: 
+No ROCm support will be enabled for TensorFlow.
+
+Do you wish to build TensorFlow with CUDA support? [y/N]: 
+No CUDA support will be enabled for TensorFlow.
+
+Do you wish to download a fresh release of clang? (Experimental) [y/N]: 
+Clang will not be downloaded.
+
+Do you wish to build TensorFlow with MPI support? [y/N]: 
+No MPI support will be enabled for TensorFlow.
+
+Please specify optimization flags to use during compilation when bazel option "--config=opt" is specified [Default is -march=native]: 
+
+
+Would you like to interactively configure ./WORKSPACE for Android builds? [y/N]: 
+Not configuring the WORKSPACE for Android builds.
+
+Preconfigured Bazel build configs. You can use any of the below by adding "--config=<>" to your build command. See tools/bazel.rc for more details.
+	--config=mkl         	# Build with MKL support.
+	--config=monolithic  	# Config for mostly static monolithic build.
+	--config=gdr         	# Build with GDR support.
+	--config=verbs       	# Build with libverbs support.
+	--config=ngraph      	# Build with Intel nGraph support.
+Configuration finished
 ```

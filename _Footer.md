@@ -7,6 +7,11 @@ $ sudo -H pip3 install -U --user keras_applications==1.0.6 --no-deps
 $ sudo -H pip3 install -U --user keras_preprocessing==1.0.5 --no-deps
 
 $ cd ~
+$ wget https://github.com/bazelbuild/bazel/releases/download/0.21.0/bazel-0.21.0-installer-linux-x86_64.sh
+$ chmod +x bazel-0.21.0-installer-linux-x86_64.sh
+$ ./bazel-0.21.0-installer-linux-x86_64.sh --user
+
+$ cd ~
 $ mkdir work;cd work
 $ git clone -b v1.12.0 https://github.com/tensorflow/tensorflow.git
 $ cd tensorflow

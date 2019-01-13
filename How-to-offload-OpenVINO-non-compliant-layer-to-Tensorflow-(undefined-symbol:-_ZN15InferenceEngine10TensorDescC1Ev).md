@@ -14,7 +14,7 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 
 ## Results
 ### By Tensorflow version
-#### tensorflow v1.4.1 + bazel 0.11.1 --- See (https://github.com/tensorflow/tensorflow/issues/15492)  
+#### tensorflow v1.4.1 + bazel 0.11.1 ---  
 ```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
 
@@ -29,6 +29,7 @@ $ sudo /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/exte
 #      fail("%s requires Bazel >=%s but was %s" % (
 #          project, bazel_version, native.bazel_version))
 ```
+See (https://github.com/tensorflow/tensorflow/issues/15492)  
 ```bash
 $ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 

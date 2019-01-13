@@ -23,18 +23,21 @@ $ sudo bash ./compile.sh
 $ sudo cp output/bazel /usr/local/bin
 ```
 ```bash
+$ sudo rm -rf tensorflow
+$ sudo rm -rf /home/xxxx/.cache/bazel/_bazel_root
+
+$ git clone -b v1.4.1 https://github.com/tensorflow/tensorflow.git
+$ export TF_ROOT_DIR=/home/xxxx/tensorflow
+$ cd $TF_ROOT_DIR
+$ git checkout -b v1.4.1
+$ ./configure
+```
+```bash
 $ nano /home/xxxx/work/tensorflow/tensorflow/workspace.bzl
 
 #    if minimum_bazel_version > current_bazel_version:
 #      fail("\nCurrent Bazel version is {}, expected at least {}\n".format(
 #          native.bazel_version, bazel_version))
-```
-```bash
-$ sudo nano /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/external/io_bazel_rules_closure/closure/repositories.bzl
-
-#    if minimum_bazel_version > current_bazel_version:
-#      fail("%s requires Bazel >=%s but was %s" % (
-#          project, bazel_version, native.bazel_version))
 ```
 See (https://github.com/tensorflow/tensorflow/issues/15492)  
 ```bash
@@ -44,9 +47,17 @@ $ sudo nano /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_c
 bazel build --incompatible_load_argument_is_label=false //tensorflow/cc/inference_engine_layer:libtensorflow_call_layer.so
 ```
 ```bash
-$ cd $TF_ROOT_DIR
-$ ./configure
+$ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
+```
+```bash
+$ sudo nano /home/xxxx/.cache/bazel/_bazel_root/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/external/io_bazel_rules_closure/closure/repositories.bzl
 
+#    if minimum_bazel_version > current_bazel_version:
+#      fail("%s requires Bazel >=%s but was %s" % (
+#          project, bazel_version, native.bazel_version))
+```
+```bash
+$ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```
 #### tensorflow v1.5.1 + bazel 0.17.2  --- ".so" Something is wrong  
 ```bash

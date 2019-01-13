@@ -77,14 +77,15 @@ Configuration finished
 
 $ sudo /var/lib/dpkg/info/ca-certificates-java.postinst configure
 $ sudo rm -rf /home/<username>/.cache/bazel/_bazel_<username>
-$ nano tools/bazel.rc
-build --define=grpc_no_ares=true #<--- Before
-build --define=grpc_no_ares=false #<--- After
+#$ nano tools/bazel.rc
+#build --define=grpc_no_ares=true #<--- Before
+#build --define=grpc_no_ares=false #<--- After
 
 $ bazel build \
 --incompatible_remove_native_http_archive=false \
 --incompatible_package_name_is_a_function=false \
 --config=opt \
+--define=grpc_no_ares=true \
 //tensorflow/tools/pip_package:build_pip_package
 
 $ ./bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg

@@ -21,3 +21,12 @@ undefined symbol: _ZNK15InferenceEngine4Data13getTensorDescEv	(./libtensorflow_c
 undefined symbol: _ZN15InferenceEngine12BlockingDescC1ERKSt6vectorImSaImEES5_	(./libtensorflow_call_layer.so)
 undefined symbol: _ZN15InferenceEngine10TensorDescC1ERKNS_9PrecisionESt6vectorImSaImEERKNS_12BlockingDescE	(./libtensorflow_call_layer.so)
 ```
+
+```bash
+$ sudo rm -rf tensorflow
+$ sudo rm -rf /home/b920405/.cache/bazel/_bazel_root
+$ git clone -b v1.x.x https://github.com/tensorflow/tensorflow.git
+$ cd tensorflow
+$ git checkout -b v1.x.x
+$ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
+```

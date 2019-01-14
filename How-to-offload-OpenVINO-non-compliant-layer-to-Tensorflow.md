@@ -172,6 +172,11 @@ $ export TF_ROOT_DIR=/home/<username>/git/tensorflow
 $ cd ~/git/tensorflow
 $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```
+```bash
+### Output path of ".so" file
+bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so
+```
+
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  
 #### tensorflow v1.11.0 + bazel 0.17.2 --- ".so" Something is wrong  
 #### tensorflow v1.12.0 + bazel 0.17.2 --- ".so" Something is wrong  

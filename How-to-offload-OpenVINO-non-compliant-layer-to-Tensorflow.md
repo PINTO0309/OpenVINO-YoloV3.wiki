@@ -176,6 +176,9 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 ### Output path of ".so" file
 /home/<username>/git/tensorflow/bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so
 ```
+```bash
+$ ldd -r /home/<username>/git/tensorflow/bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so
+```
 
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  
 #### tensorflow v1.11.0 + bazel 0.17.2 --- ".so" Something is wrong  

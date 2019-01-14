@@ -163,6 +163,7 @@ $ cd tensorflow
 $ git checkout -b v1.7.1
 $ ./configure
 $ sudo bazel build --config opt //tensorflow/tools/pip_package:build_pip_package
+$ ./bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 ```
 
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  

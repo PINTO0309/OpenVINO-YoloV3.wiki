@@ -161,6 +161,8 @@ $ mkdir git;cd git
 $ git clone -b v1.7.1 https://github.com/tensorflow/tensorflow.git
 $ cd tensorflow
 $ git checkout -b v1.7.1
+$ ./configure
+$ sudo bazel build --config opt //tensorflow/tools/pip_package:build_pip_package
 ```
 
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  

@@ -177,6 +177,10 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 /home/<username>/git/tensorflow/bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so
 ```
 ```bash
+$ TF_INC=$(python -c 'import tensorflow as tf; print(tf.sysconfig.get_include())')
+$ TF_LIB=$(python -c 'import tensorflow as tf; print(tf.sysconfig.get_lib())')
+```
+```bash
 $ ldd -r /home/<username>/git/tensorflow/bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so
 ```
 

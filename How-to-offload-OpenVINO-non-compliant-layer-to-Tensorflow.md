@@ -191,7 +191,7 @@ $ nm -CDu libtensorflow_call_layer.so | grep TensorDesc
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  
 #### tensorflow v1.11.0 + bazel 0.17.2 --- ".so" Something is wrong  
 #### tensorflow v1.12.0 + bazel 0.17.2 --- ".so" Something is wrong  
-  
+
 ### Symbolic link status (".so" Something is wrong)
 ```bash
 xxxx@ubuntu:~/git/tiny-yolo-tensorflow$ ldd -r libtensorflow_call_layer.so

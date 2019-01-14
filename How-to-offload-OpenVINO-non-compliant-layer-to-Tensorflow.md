@@ -142,7 +142,7 @@ $ sudo bash ./compile.sh
 $ sudo cp output/bazel /usr/local/bin
 ```
 ![08](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/08.png)  
-#### tensorflow v1.7.1 + bazel 0.16.1 ---  
+#### tensorflow v1.7.1 + bazel 0.16.1 --- ".so" Something is wrong  
 2019.01.14 Retry
 ```bash
 $ cd ~
@@ -175,10 +175,6 @@ $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_cal
 ```bash
 ### Output path of ".so" file
 /home/<username>/git/tensorflow/bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so
-```
-```bash
-$ TF_INC=$(python -c 'import tensorflow as tf; print(tf.sysconfig.get_include())')
-$ TF_LIB=$(python -c 'import tensorflow as tf; print(tf.sysconfig.get_lib())')
 ```
 ```bash
 $ ldd -r /home/<username>/git/tensorflow/bazel-bin/tensorflow/cc/inference_engine_layer/libtensorflow_call_layer.so

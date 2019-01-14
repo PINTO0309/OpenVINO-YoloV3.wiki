@@ -142,7 +142,15 @@ $ sudo bash ./compile.sh
 $ sudo cp output/bazel /usr/local/bin
 ```
 ![08](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/08.png)  
-#### tensorflow v1.7.1 + bazel 0.17.2  --- ".so" Something is wrong  
+#### tensorflow v1.7.1 + bazel 0.16.1 ---  
+2019.01.14 Retry
+```bash
+$ cd ~
+$ mkdir bazel;cd bazel
+$ wget https://github.com/bazelbuild/bazel/releases/download/0.16.1/bazel-0.16.1-dist.zip
+$ unzip bazel-0.16.1-dist.zip
+```
+
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  
 #### tensorflow v1.11.0 + bazel 0.17.2 --- ".so" Something is wrong  
 #### tensorflow v1.12.0 + bazel 0.17.2 --- ".so" Something is wrong  

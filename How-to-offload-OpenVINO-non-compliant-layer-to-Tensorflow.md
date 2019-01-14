@@ -168,6 +168,7 @@ $ sudo pip3 uninstall tensorflow-gpu tensorflow
 $ sudo -H pip3 install /tmp/tensorflow_pkg/tensorflow-1.7.1-cp35-cp35m-linux_x86_64.whl
 ```
 ```bash
+$ export TF_ROOT_DIR=/home/<username>/git/tensorflow
 $ sudo -E /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/tf_call_ie_layer/build.sh
 ```
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  

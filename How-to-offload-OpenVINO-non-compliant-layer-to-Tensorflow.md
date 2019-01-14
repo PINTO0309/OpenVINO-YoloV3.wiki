@@ -164,6 +164,8 @@ $ git checkout -b v1.7.1
 $ ./configure
 $ sudo bazel build --config opt //tensorflow/tools/pip_package:build_pip_package
 $ ./bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
+$ sudo pip3 uninstall tensorflow-gpu tensorflow
+$ sudo -H pip3 install /tmp/tensorflow_pkg/tensorflow-1.7.1-cp35-cp35m-linux_x86_64.whl
 ```
 
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  

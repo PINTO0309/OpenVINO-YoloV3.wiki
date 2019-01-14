@@ -150,6 +150,17 @@ $ mkdir bazel;cd bazel
 $ wget https://github.com/bazelbuild/bazel/releases/download/0.16.1/bazel-0.16.1-dist.zip
 $ unzip bazel-0.16.1-dist.zip
 $ rm bazel-0.16.1-dist.zip
+$ sudo bash ./compile.sh
+$ sudo cp output/bazel /usr/local/bin
+$ sudo rm -rf ~/.cache/bazel/_bazel_<username>
+$ rm -rf ~/.bazel ~/.bazelrc
+```
+```bash
+$ cd ~
+$ mkdir git;cd git
+$ git clone -b v1.7.1 https://github.com/tensorflow/tensorflow.git
+$ cd tensorflow
+$ git checkout -b v1.7.1
 ```
 
 #### tensorflow v1.9.0 + bazel 0.17.2  --- ".so" Something is wrong  

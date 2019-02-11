@@ -175,14 +175,33 @@ net = IENetwork(model=model_xml, weights=model_bin)
 plugin = IEPlugin(device="MYRIAD")
 exec_net = plugin.load(network=net)
 input_blob = next(iter(net.inputs))
-out_blob = next(iter(net.outputs))
+#out_blob = next(iter(net.outputs))
 
 print(input_blob)
 print(net.outputs)
+
+cap = cv2.VideoCapture(0)
+cap.set(cv2.CAP_PROP_FPS, 30)
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 320)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 240)
+
+ret, image = cap.read()
+
+m_input_size = 416
+
+prepimg = cv2.resize(image, (m_input_size, m_input_size))
+prepimg = prepimg[np.newaxis, :, :, :]     # Batch size axis add
+prepimg = prepimg.transpose((0, 3, 1, 2))  # NHWC to NCHW
+outputs = exec_net.infer(inputs={input_blob: prepimg})
+
+objects = []
+for output in outputs.values():
+    print(output.shape)
 ```
 ```bash
 $ python3 openvino_modelload_test.py
 input_1
-{'conv2d_10/convolution': <openvino.inference_engine.ie_api.OutputInfo object at 0x7fc4ee80e120>, 
-'conv2d_13/convolution': <openvino.inference_engine.ie_api.OutputInfo object at 0x7fc4ee80e198>}
+{'conv2d_13/convolution': <openvino.inference_engine.ie_api.OutputInfo object at 0x7f958e470198>, 'conv2d_10/convolution': <openvino.inference_engine.ie_api.OutputInfo object at 0x7f958e470120>}
+(1, 255, 26, 26)
+(1, 255, 13, 13)
 ```

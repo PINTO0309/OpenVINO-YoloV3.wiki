@@ -83,9 +83,15 @@ bazel run tensorflow/tools/benchmark:benchmark_model -- \
 **https://qiita.com/yoyoyo_/items/10d550b03b4b9c175d9c**  
 **https://github.com/qqwweee/keras-yolo3.git**  
 ```bash
+$ wget https://pjreddie.com/media/files/yolov3.weights
 $ wget https://pjreddie.com/media/files/yolov3-tiny.weights
+
+$ python3 convert.py yolov3.cfg yolov3.weights model_data/yolo.h5
 $ python3 convert.py yolov3-tiny.cfg yolov3-tiny.weights model_data/yolo-tiny.h5
 
+$ python3 keras2tensorflow/keras_to_tensorflow.py \
+--input_model="model_data/yolo.h5" \
+--output_model="model_data/yolo.pb"
 $ python3 keras2tensorflow/keras_to_tensorflow.py \
 --input_model="model_data/yolo-tiny.h5" \
 --output_model="model_data/yolo-tiny.pb"

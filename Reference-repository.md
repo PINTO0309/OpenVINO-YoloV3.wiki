@@ -116,3 +116,41 @@ $ sudo python3 /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/m
 --data_type FP16 \
 --input_shape [1,416,416,3]
 ```
+```bash
+Model Optimizer arguments:
+Common parameters:
+	- Path to the Input Model: 	/home/b920405/git/keras-yolo3/model_data/yolo-tiny.pb
+	- Path for generated IR: 	/home/b920405/git/keras-yolo3/irmodels/tiny-YoloV3/FP16
+	- IR output name: 	yolo-tiny
+	- Log level: 	ERROR
+	- Batch: 	Not specified, inherited from the model
+	- Input layers: 	Not specified, inherited from the model
+	- Output layers: 	Not specified, inherited from the model
+	- Input shapes: 	[1,416,416,3]
+	- Mean values: 	Not specified
+	- Scale values: 	Not specified
+	- Scale factor: 	Not specified
+	- Precision of IR: 	FP16
+	- Enable fusing: 	True
+	- Enable grouped convolutions fusing: 	True
+	- Move mean values to preprocess section: 	False
+	- Reverse input channels: 	False
+TensorFlow specific parameters:
+	- Input model in text protobuf format: 	False
+	- Offload unsupported operations: 	False
+	- Path to model dump for TensorBoard: 	None
+	- List of shared libraries with TensorFlow custom layers implementation: 	None
+	- Update the configuration file with input/output node names: 	None
+	- Use configuration file used to generate the model with Object Detection API: 	None
+	- Operations to offload: 	None
+	- Patterns to offload: 	None
+	- Use the config file: 	None
+Model Optimizer version: 	1.5.12.49d067a0
+/usr/local/lib/python3.5/dist-packages/h5py/__init__.py:34: FutureWarning: Conversion of the second argument of issubdtype from `float` to `np.floating` is deprecated. In future, it will be treated as `np.float64 == np.dtype(float).type`.
+  from ._conv import register_converters as _register_converters
+
+[ SUCCESS ] Generated IR model.
+[ SUCCESS ] XML file: /home/b920405/git/keras-yolo3/irmodels/tiny-YoloV3/FP16/yolo-tiny.xml
+[ SUCCESS ] BIN file: /home/b920405/git/keras-yolo3/irmodels/tiny-YoloV3/FP16/yolo-tiny.bin
+[ SUCCESS ] Total execution time: 4.44 seconds. 
+```

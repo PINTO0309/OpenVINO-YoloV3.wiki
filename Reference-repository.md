@@ -154,3 +154,20 @@ Model Optimizer version: 	1.5.12.49d067a0
 [ SUCCESS ] BIN file: /home/b920405/git/keras-yolo3/irmodels/tiny-YoloV3/FP16/yolo-tiny.bin
 [ SUCCESS ] Total execution time: 4.44 seconds. 
 ```
+```python
+##
+## python3 openvino_modelload_test.py
+##
+import sys
+import cv2
+import numpy as np
+from openvino.inference_engine import IENetwork, IEPlugin
+
+model_xml="irmodels/tiny-YoloV3/FP16/yolo-tiny.xml"
+model_bin="irmodels/tiny-YoloV3/FP16/yolo-tiny.bin"
+net = IENetwork(model=model_xml, weights=model_bin)
+plugin = IEPlugin(device="MYRIAD")
+exec_net = plugin.load(network=net)
+input_blob = next(iter(net.inputs))
+out_blob = next(iter(net.outputs))
+```

@@ -87,6 +87,9 @@ bazel run tensorflow/tools/benchmark:benchmark_model -- \
 **https://qiita.com/yoyoyo_/items/10d550b03b4b9c175d9c**  
 **https://github.com/qqwweee/keras-yolo3.git**  
 ```bash
+$ git clone https://github.com/qqwweee/keras-yolo3.git
+$ cd keras-yolo3
+
 $ wget https://pjreddie.com/media/files/yolov3.weights
 $ wget https://pjreddie.com/media/files/yolov3-tiny.weights
 

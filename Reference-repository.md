@@ -171,3 +171,8 @@ exec_net = plugin.load(network=net)
 input_blob = next(iter(net.inputs))
 out_blob = next(iter(net.outputs))
 ```
+```bash
+$ python3 openvino_modelload_test.py
+input_1
+conv2d_13/convolution
+```

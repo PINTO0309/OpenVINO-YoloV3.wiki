@@ -109,3 +109,10 @@ bazel run tensorflow/tools/benchmark:benchmark_model -- \
 --input_layer_shape=-1,-1,-1,3 \
 --output_layer=conv2d_10/BiasAdd,conv2d_13/BiasAdd
 ```
+```bash
+$ sudo python3 /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/mo_tf.py \
+--input_model model_data/yolo-tiny.pb \
+--output_dir irmodels/tiny-YoloV3/FP16 \
+--data_type FP16 \
+--shape [1,416,416,3]
+```

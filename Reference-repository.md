@@ -114,5 +114,5 @@ $ sudo python3 /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/m
 --input_model model_data/yolo-tiny.pb \
 --output_dir irmodels/tiny-YoloV3/FP16 \
 --data_type FP16 \
---shape [1,416,416,3]
+--input_shape [1,416,416,3]
 ```

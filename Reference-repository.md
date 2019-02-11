@@ -93,3 +93,19 @@ $ python3 keras2tensorflow/keras_to_tensorflow.py \
 $ cd ~/git/tensorflow
 bazel-bin/tensorflow/tools/graph_transforms/summarize_graph --in_graph=/home/b920405/git/keras-yolo3/model_data/yolo-tiny.pb
 ```
+```bash
+$ bazel-bin/tensorflow/tools/graph_transforms/summarize_graph --in_graph=/home/b920405/git/keras-yolo3/model_data/yolo-tiny.pb
+Found 1 possible inputs: (name=input_1, type=float(1), shape=[?,?,?,3]) 
+No variables spotted.
+Found 2 possible outputs: (name=conv2d_10/BiasAdd, op=BiasAdd) (name=conv2d_13/BiasAdd, op=BiasAdd) 
+Found 8858751 (8.86M) const parameters, 0 (0) variable parameters, and 0 control_edges
+Op types used: 75 Const, 59 Identity, 13 Conv2D, 12 Mul, 11 FusedBatchNorm, 11 Maximum, \
+6 MaxPool, 2 BiasAdd, 1 ConcatV2, 1 Placeholder, 1 ResizeNearestNeighbor, 1 Shape, 1 StridedSlice
+To use with tensorflow/tools/benchmark:benchmark_model try these arguments:
+bazel run tensorflow/tools/benchmark:benchmark_model -- \
+--graph=/home/b920405/git/keras-yolo3/model_data/yolo-tiny.pb \
+--show_flops --input_layer=input_1 \
+--input_layer_type=float \
+--input_layer_shape=-1,-1,-1,3 \
+--output_layer=conv2d_10/BiasAdd,conv2d_13/BiasAdd
+```

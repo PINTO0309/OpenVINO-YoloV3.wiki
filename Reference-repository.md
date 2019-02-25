@@ -235,3 +235,4 @@ $ sudo python3 /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/m
 --input yolov3-tiny/net1 \
 --output yolov3-tiny/convolutional10/BiasAdd,yolov3-tiny/convolutional13/BiasAdd
 ```
+![10](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/10.png)

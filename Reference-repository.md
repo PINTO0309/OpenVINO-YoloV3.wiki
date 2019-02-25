@@ -235,4 +235,44 @@ $ sudo python3 /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/m
 --input yolov3-tiny/net1 \
 --output yolov3-tiny/convolutional10/BiasAdd,yolov3-tiny/convolutional13/BiasAdd
 ```
+```bash
+Model Optimizer arguments:
+Common parameters:
+	- Path to the Input Model: 	/home/b920405/git/DW2TF/data/frozen_yolov3-tiny.pb
+	- Path for generated IR: 	/home/b920405/git/DW2TF/irmodels/YoloV3/FP16
+	- IR output name: 	frozen_yolov3-tiny
+	- Log level: 	ERROR
+	- Batch: 	1
+	- Input layers: 	yolov3-tiny/net1
+	- Output layers: 	yolov3-tiny/convolutional10/BiasAdd,yolov3-tiny/convolutional13/BiasAdd
+	- Input shapes: 	Not specified, inherited from the model
+	- Mean values: 	Not specified
+	- Scale values: 	Not specified
+	- Scale factor: 	Not specified
+	- Precision of IR: 	FP16
+	- Enable fusing: 	True
+	- Enable grouped convolutions fusing: 	True
+	- Move mean values to preprocess section: 	False
+	- Reverse input channels: 	False
+TensorFlow specific parameters:
+	- Input model in text protobuf format: 	False
+	- Offload unsupported operations: 	False
+	- Path to model dump for TensorBoard: 	None
+	- List of shared libraries with TensorFlow custom layers implementation: 	None
+	- Update the configuration file with input/output node names: 	None
+	- Use configuration file used to generate the model with Object Detection API: 	None
+	- Operations to offload: 	None
+	- Patterns to offload: 	None
+	- Use the config file: 	None
+Model Optimizer version: 	1.5.12.49d067a0
+/usr/local/lib/python3.5/dist-packages/h5py/__init__.py:34: FutureWarning: Conversion of the second argument of issubdtype from `float` to `np.floating` is deprecated. In future, it will be treated as `np.float64 == np.dtype(float).type`.
+  from ._conv import register_converters as _register_converters
+/opt/intel/computer_vision_sdk_2018.5.455/deployment_tools/model_optimizer/mo/middle/passes/fusing/decomposition.py:65: RuntimeWarning: invalid value encountered in sqrt
+  scale = 1. / np.sqrt(variance.value + eps)
+
+[ SUCCESS ] Generated IR model.
+[ SUCCESS ] XML file: /home/b920405/git/DW2TF/irmodels/YoloV3/FP16/frozen_yolov3-tiny.xml
+[ SUCCESS ] BIN file: /home/b920405/git/DW2TF/irmodels/YoloV3/FP16/frozen_yolov3-tiny.bin
+[ SUCCESS ] Total execution time: 3.70 seconds. 
+```
 ![10](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/10.png)

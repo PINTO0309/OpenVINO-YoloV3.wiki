@@ -82,7 +82,7 @@ bazel run tensorflow/tools/benchmark:benchmark_model -- \
 [ ERROR ]  Part of the nodes was not translated to IE. Stopped. 
 ```
 
-## Conversion success
+## Conversion success (1)
 
 **https://qiita.com/yoyoyo_/items/10d550b03b4b9c175d9c**  
 **https://github.com/qqwweee/keras-yolo3.git**  
@@ -211,4 +211,27 @@ input_1
 {'conv2d_13/convolution': <openvino.inference_engine.ie_api.OutputInfo object at 0x7f958e470198>, 'conv2d_10/convolution': <openvino.inference_engine.ie_api.OutputInfo object at 0x7f958e470120>}
 (1, 255, 26, 26)
 (1, 255, 13, 13)
+```
+
+## Conversion success (2)
+**https://github.com/jinyu121/DW2TF.git**
+
+```bash
+$ cd ~/DW2TF/data
+$ python3 freeze_graph.py \
+--input_graph=yolov3-tiny.pb \
+--input_checkpoint=yolov3-tiny.ckpt \
+--output_graph=frozen_yolov3-tiny.pb \
+--output_node_names=yolov3-tiny/convolutional10/BiasAdd,yolov3-tiny/convolutional13/BiasAdd \
+--input_binary=True
+```
+```bash
+$ cd ~/DW2TF
+$ sudo python3 /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/mo_tf.py \
+--input_model data/frozen_yolov3-tiny.pb \
+--output_dir irmodels/YoloV3/FP16 \
+--data_type FP16 \
+--batch 1 \
+--input yolov3-tiny/net1 \
+--output yolov3-tiny/convolutional10/BiasAdd,yolov3-tiny/convolutional13/BiasAdd
 ```

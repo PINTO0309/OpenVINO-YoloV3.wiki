@@ -277,7 +277,9 @@ Model Optimizer version: 	1.5.12.49d067a0
 ```
 ![10](https://github.com/PINTO0309/OpenVINO-YoloV3/blob/master/media/10.png)  
 Edit ".xml" manually  
-`negative_slope="0.10000000149011612"` to `negative_slope="0.11"`  
+- `negative_slope="0.10000000149011612"` to `negative_slope="0.11"`  
+  - Other than just before the `Convolution` layer of `kernel = "1,1"`
+  - Other than just before the Resample layer
 ```xml
 <?xml version="1.0" ?>
 <net batch="1" name="frozen_yolov3-tiny" version="4">
